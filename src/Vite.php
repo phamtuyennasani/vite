@@ -32,9 +32,9 @@ class Vite
      * @var array
      */
     protected static $paths = [
-        'hotFile' => '/assets/hot',
-        'build' => '/assets/build',
-        'assets' => '/assets/vite',
+        'hotFile' => 'assets/vite/hot',
+        'build' => 'assets/vite/build',
+        'assets' => 'assets/vite/build',
     ];
 
     /**
