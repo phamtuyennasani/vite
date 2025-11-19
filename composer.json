@@ -11,7 +11,7 @@
     ],
     "autoload": {
         "psr-4": {
-            "NASANI\\Vite\\": "src"
+            "NASANI\\": "src"
         },
         "files": [
             "src/functions.php"

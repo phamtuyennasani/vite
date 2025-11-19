@@ -1,6 +1,6 @@
 <?php
 
-namespace NASANI\Vite;
+namespace NASANI;
 
 use Exception;
 use Illuminate\Support\Collection;
@@ -32,9 +32,9 @@ class Vite
      * @var array
      */
     protected static $paths = [
-        'hotFile' => '/hot',
-        'build' => '/build',
-        'assets' => '/assets',
+        'hotFile' => '/assets/hot',
+        'build' => '/assets/build',
+        'assets' => '/assets/vite',
     ];
 
     /**
